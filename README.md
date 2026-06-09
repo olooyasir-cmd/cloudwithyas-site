@@ -28,7 +28,7 @@ Developer → GitHub → GitHub Actions → AWS IAM → Amazon S3 → Static Web
 
 - GitHub
 - GitHub Actions
-- Amazon S3
+- Amazon S3 Bucket
 - AWS IAM
 - YAML
 - Git
@@ -66,3 +66,5 @@ git push origin main
 ## 👨‍💻 Author
 
 Yasir Abdul-Rahaman
+
+## Thanks to CloudWithShad Learning 
